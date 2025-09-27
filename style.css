@@ -1,0 +1,382 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.sky{
+    height: 280px;
+    position: absolute;
+    top: 200;
+    width: 1365px;
+    z-index: 1;
+}
+
+
+.house {
+    width: 1366px;
+    z-index: 2;
+    position: absolute;
+}
+
+.line {
+    background-color: rgb(119, 250, 119);
+    /* background-color: rgb(127, 224, 224); */
+    top: 47%;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    position: absolute;
+    z-index: 7;
+}
+
+
+
+.road1 {
+    width: 1365px;
+    margin-top: 310px;
+    height: 150px;
+    position: absolute;
+    z-index: 4;
+}
+
+.blackdiv{
+    background-color: rgb(41, 37, 37);
+    top: 71%;
+    left: 0;
+    right: 0;
+    padding: 25px;
+    position: fixed;
+}
+
+.road2 {
+    top: 78%;
+    width: 1365px;
+    height: 150px;
+    position: fixed;
+}
+
+
+.bird {
+    position: fixed;
+    z-index: 3;
+    left: 50px;
+    width: 200px;
+    top: 25%;
+}
+
+
+.streetlight {
+    display: flex;
+    width: 30px;
+    height: 100px;
+    gap: 210px;
+    position: fixed;
+    z-index: 5;
+    top: 52%;
+}
+
+
+.man {
+    width: 150px;
+    position: fixed;
+    top: 18%;
+    z-index: 6;
+    
+}
+
+.lady {
+    width: 150px;
+    z-index: 5;
+    top: 17%;
+    position: fixed;
+}
+
+
+
+.policecar {
+    width: 200px;
+    z-index: 8;
+    top: 32%;
+    position: fixed;
+}
+
+
+.motorcycle {
+    width: 150px;
+    top: 32%;
+    position: fixed;
+    z-index: 8;
+}
+
+
+.bluetruck {
+    width: 200px;
+    top: 43%;
+    position: fixed;
+    z-index: 5;
+}
+
+
+
+.blueaircraft {
+    width: 200px;
+    position: fixed;
+    top: 10%;
+    z-index: 3;
+}
+
+
+
+.aeroplane {
+    position: fixed;
+    top: 2%;
+    z-index: 4;
+}
+
+
+.yellowtruck {
+    width: 200px;
+    top: 82%;
+    position: fixed;
+}
+
+
+.sportcar {
+    width: 200px;
+    position: fixed;
+    top: 77%;
+}
+
+
+.bicycle {
+    width: 120px;
+    position: fixed;
+    top: 85%;
+}
+
+
+.policecar2 {
+    width: 120px;
+    position: fixed;
+    top: 92%;
+}
+
+
+
+
+/* Animation  */
+.man {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: man;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes man {
+    from {
+        transform: translate(1500px, 0px);
+    }
+
+    to {
+        transform: translate(-500px, 0px);
+    }
+}
+
+
+
+.lady {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: woman;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes lady {
+    from {
+        transform: translate(-500px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+
+
+.policecar {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: policecar;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes policecar {
+    from {
+        transform: translate(1500px, 0px);
+    }
+
+    to {
+        transform: translate(-600px, 0px);
+    }
+}
+
+
+.motorcycle {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: motorcycle;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes motorcycle {
+    from {
+        transform: translate(1500px, 0px);
+    }
+
+    to {
+        transform: translate(-500px, 0px);
+    }
+} 
+
+
+
+.bluetruck {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bluetruck;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes bluetruck {
+    from {
+        transform: translate(1500px, 0px);
+    }
+
+    to {
+        transform: translate(-300px, 0px);
+    }
+}
+
+
+.blueaircraft {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: blueaircraft;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes blueaircraft {
+    from {
+        transform: translate(1500px, 0px);
+    }
+
+    to {
+        transform: translate(-300px, 0px);
+    }
+}
+
+
+.aeroplane {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: aeroplane;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes aeroplane {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-300px, 0px);
+    }
+}
+
+
+.yellowtruck {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: yellowtruck;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes yellowtruck {
+    from {
+        transform: translate(-300px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+
+
+.sportcar {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: sportcar;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes sportcar {
+    from {
+        transform: translate(-300px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+
+
+.bicycle {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bicycle;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes bicycle {
+    from {
+        transform: translate(-300px, 0px);
+    }
+
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+
+
+
+.policecar2 {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: policecar2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+
+@keyframes policecar2 {
+    from {
+        transform: translate(-300px,0px);
+    }
+
+    to {
+        transform: translate(1500px, 0px);
+    }
+} 
